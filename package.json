@@ -1,0 +1,10 @@
+{
+  "name": "derrape-total-3d",
+  "version": "1.0.0",
+  "description": "Juego de karts 3D en el navegador (Three.js) con modo online por WebSocket.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
